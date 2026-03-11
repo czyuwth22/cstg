@@ -32,7 +32,7 @@ class Verification2Fa implements MiddlewareInterface
      * @var array
      */
     public array $need2faRouters = [
-		'/user/Auth/login',
+		'/user/auth/login',
 		'/user/Auth/changePwd',
         '/User/withdraw',
         '/User/refundRecharge',
